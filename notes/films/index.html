@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,19 +38,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-5de16f5e46225c21e2daa90d340bf64f.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-3218d7d29a29f08bc4fdf3802c3e3ca5.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-5de16f5e46225c21e2daa90d340bf64f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-6b6957c917596b414ec0b78690761e87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-3e093bee6543301440ddf62f4812d6b8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-ceba98ac965dc76a4c8d218d359d6c22.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-3e093bee6543301440ddf62f4812d6b8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-48e19c6b28793e4c6be35a9796831fe3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-85da07b35f11d5e405d81c75558a7032.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-48e19c6b28793e4c6be35a9796831fe3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -103,6 +99,12 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DLC4C8LZFB"></script>
 
@@ -115,7 +117,7 @@ gtag('config', 'G-DLC4C8LZFB', { 'anonymize_ip': true});
 </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -147,7 +149,7 @@ window.Quarto = {
 <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -170,7 +172,6 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
-          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -200,19 +201,13 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-    }
-    // Hack to workaround the fact that safari doesn't
-    // properly recolor the scrollbar when toggling (#1455).
-    // Not run on load: stylesheets are set before first paint there, and
-    // scrolling would undo the scroll to a URL fragment (#14973).
-    // The one pixel nudge keeps the reader where they were.
-    const refreshSafariScrollbar = () => {
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        const scrollY = window.scrollY;
-        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        window.scrollTo(0, 1);
         setTimeout(() => {
-          window.scrollTo(0, scrollY);
+          window.scrollTo(0, 0);
           manageTransitions("body", true);
         }, 40);
       }
@@ -307,7 +302,6 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
-      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -317,7 +311,6 @@ window.Quarto = {
         return;
       const alternate = e.matches
       toggleColorMode(alternate);
-      refreshSafariScrollbar();
       localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
       toggleGiscusIfUsed(alternate, darkModeDefault);
     });
@@ -331,14 +324,15 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Austin’s Blog</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -358,9 +352,8 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -370,7 +363,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -393,7 +386,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 2, 2026</p>
+      <p class="date-modified">December 3, 2026</p>
     </div>
   </div>
     
@@ -451,7 +444,46 @@ window.Quarto = {
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-listing-title-sort="No Other Choice">
+<tr data-index="0" data-listing-title-sort="The Bourne Ultimatum">
+<td>
+<span class="listing-title">The Bourne Ultimatum</span>
+</td>
+<td>
+<span class="listing-director">Greengrass</span>
+</td>
+<td>
+<span class="listing-year">2007</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-listing-title-sort="The Bourne Supremacy">
+<td>
+<span class="listing-title">The Bourne Supremacy</span>
+</td>
+<td>
+<span class="listing-director">Greengrass</span>
+</td>
+<td>
+<span class="listing-year">2004</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-listing-title-sort="The Guns of Navarone">
+<td>
+<span class="listing-title">The Guns of Navarone</span>
+</td>
+<td>
+<span class="listing-director">Thompson</span>
+</td>
+<td>
+<span class="listing-year">1961</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-listing-title-sort="No Other Choice">
 <td>
 <span class="listing-title">No Other Choice</span>
 </td>
@@ -464,7 +496,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="1" data-listing-title-sort="In the Mood for Love">
+<tr data-index="4" data-listing-title-sort="In the Mood for Love">
 <td>
 <span class="listing-title">In the Mood for Love</span>
 </td>
@@ -477,7 +509,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="2" data-listing-title-sort="The Godfather Part II">
+<tr data-index="5" data-listing-title-sort="The Godfather Part II">
 <td>
 <span class="listing-title">The Godfather Part II</span>
 </td>
@@ -490,7 +522,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="3" data-listing-title-sort="The Godfather">
+<tr data-index="6" data-listing-title-sort="The Godfather">
 <td>
 <span class="listing-title">The Godfather</span>
 </td>
@@ -503,7 +535,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="4" data-listing-title-sort="Roma">
+<tr data-index="7" data-listing-title-sort="Roma">
 <td>
 <span class="listing-title">Roma</span>
 </td>
@@ -516,7 +548,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="5" data-listing-title-sort="Anatomy of a Fall">
+<tr data-index="8" data-listing-title-sort="Anatomy of a Fall">
 <td>
 <span class="listing-title">Anatomy of a Fall</span>
 </td>
@@ -529,7 +561,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="6" data-listing-title-sort="The Wonderers">
+<tr data-index="9" data-listing-title-sort="The Wonderers">
 <td>
 <span class="listing-title">The Wonderers</span>
 </td>
@@ -542,7 +574,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="7" data-listing-title-sort="Tokyo Story">
+<tr data-index="10" data-listing-title-sort="Tokyo Story">
 <td>
 <span class="listing-title">Tokyo Story</span>
 </td>
@@ -555,7 +587,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="8" data-listing-title-sort="American Fiction">
+<tr data-index="11" data-listing-title-sort="American Fiction">
 <td>
 <span class="listing-title">American Fiction</span>
 </td>
@@ -568,7 +600,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="9" data-listing-title-sort="Lady Bird">
+<tr data-index="12" data-listing-title-sort="Lady Bird">
 <td>
 <span class="listing-title">Lady Bird</span>
 </td>
@@ -581,7 +613,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="10" data-listing-title-sort="System Crasher">
+<tr data-index="13" data-listing-title-sort="System Crasher">
 <td>
 <span class="listing-title">System Crasher</span>
 </td>
@@ -594,7 +626,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="11" data-listing-title-sort="True Grit">
+<tr data-index="14" data-listing-title-sort="True Grit">
 <td>
 <span class="listing-title">True Grit</span>
 </td>
@@ -607,7 +639,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="12" data-listing-title-sort="No Country for Old Men">
+<tr data-index="15" data-listing-title-sort="No Country for Old Men">
 <td>
 <span class="listing-title">No Country for Old Men</span>
 </td>
@@ -620,7 +652,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="13" data-listing-title-sort="Eternal Sunshine of the Spotless Mind">
+<tr data-index="16" data-listing-title-sort="Eternal Sunshine of the Spotless Mind">
 <td>
 <span class="listing-title">Eternal Sunshine of the Spotless Mind</span>
 </td>
@@ -633,7 +665,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="14" data-listing-title-sort="Boyhood">
+<tr data-index="17" data-listing-title-sort="Boyhood">
 <td>
 <span class="listing-title">Boyhood</span>
 </td>
@@ -646,7 +678,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="15" data-listing-title-sort="Whiplash">
+<tr data-index="18" data-listing-title-sort="Whiplash">
 <td>
 <span class="listing-title">Whiplash</span>
 </td>
@@ -659,7 +691,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="16" data-listing-title-sort="The Bourne Identity">
+<tr data-index="19" data-listing-title-sort="The Bourne Identity">
 <td>
 <span class="listing-title">The Bourne Identity</span>
 </td>
@@ -672,7 +704,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="17" data-listing-title-sort="La La Land">
+<tr data-index="20" data-listing-title-sort="La La Land">
 <td>
 <span class="listing-title">La La Land</span>
 </td>
@@ -685,7 +717,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="18" data-listing-title-sort="Hell or High Water">
+<tr data-index="21" data-listing-title-sort="Hell or High Water">
 <td>
 <span class="listing-title">Hell or High Water</span>
 </td>
@@ -698,7 +730,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="19" data-listing-title-sort="Dheepan">
+<tr data-index="22" data-listing-title-sort="Dheepan">
 <td>
 <span class="listing-title">Dheepan</span>
 </td>
@@ -711,7 +743,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="20" data-listing-title-sort="Persona">
+<tr data-index="23" data-listing-title-sort="Persona">
 <td>
 <span class="listing-title">Persona</span>
 </td>
@@ -724,7 +756,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="21" data-listing-title-sort="Wind River">
+<tr data-index="24" data-listing-title-sort="Wind River">
 <td>
 <span class="listing-title">Wind River</span>
 </td>
@@ -737,7 +769,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="22" data-listing-title-sort="What Tomorrow Brings">
+<tr data-index="25" data-listing-title-sort="What Tomorrow Brings">
 <td>
 <span class="listing-title">What Tomorrow Brings</span>
 </td>
@@ -750,7 +782,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="23" data-listing-title-sort="Grave of the Fireflies">
+<tr data-index="26" data-listing-title-sort="Grave of the Fireflies">
 <td>
 <span class="listing-title">Grave of the Fireflies</span>
 </td>
@@ -763,7 +795,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="24" data-listing-title-sort="1917">
+<tr data-index="27" data-listing-title-sort="1917">
 <td>
 <span class="listing-title">1917</span>
 </td>
@@ -776,7 +808,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="25" data-listing-title-sort="Birdman">
+<tr data-index="28" data-listing-title-sort="Birdman">
 <td>
 <span class="listing-title">Birdman</span>
 </td>
@@ -789,7 +821,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="26" data-listing-title-sort="Rogue One">
+<tr data-index="29" data-listing-title-sort="Rogue One">
 <td>
 <span class="listing-title">Rogue One</span>
 </td>
@@ -802,7 +834,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="27" data-listing-title-sort="Ex Machina">
+<tr data-index="30" data-listing-title-sort="Ex Machina">
 <td>
 <span class="listing-title">Ex Machina</span>
 </td>
@@ -815,7 +847,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="28" data-listing-title-sort="Train Dreams">
+<tr data-index="31" data-listing-title-sort="Train Dreams">
 <td>
 <span class="listing-title">Train Dreams</span>
 </td>
@@ -828,7 +860,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="29" data-listing-title-sort="There Will Be Blood">
+<tr data-index="32" data-listing-title-sort="There Will Be Blood">
 <td>
 <span class="listing-title">There Will Be Blood</span>
 </td>
@@ -841,7 +873,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="30" data-listing-title-sort="Silence">
+<tr data-index="33" data-listing-title-sort="Silence">
 <td>
 <span class="listing-title">Silence</span>
 </td>
@@ -854,7 +886,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="31" data-listing-title-sort="Her">
+<tr data-index="34" data-listing-title-sort="Her">
 <td>
 <span class="listing-title">Her</span>
 </td>
@@ -867,7 +899,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="32" data-listing-title-sort="Memento">
+<tr data-index="35" data-listing-title-sort="Memento">
 <td>
 <span class="listing-title">Memento</span>
 </td>
@@ -880,7 +912,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="33" data-listing-title-sort="Edge of Tomorrow">
+<tr data-index="36" data-listing-title-sort="Edge of Tomorrow">
 <td>
 <span class="listing-title">Edge of Tomorrow</span>
 </td>
@@ -893,7 +925,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="34" data-listing-title-sort="Three Billboards Outside Ebbing, Missouri">
+<tr data-index="37" data-listing-title-sort="Three Billboards Outside Ebbing, Missouri">
 <td>
 <span class="listing-title">Three Billboards Outside Ebbing, Missouri</span>
 </td>
@@ -906,7 +938,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="35" data-listing-title-sort="Good Will Hunting">
+<tr data-index="38" data-listing-title-sort="Good Will Hunting">
 <td>
 <span class="listing-title">Good Will Hunting</span>
 </td>
@@ -919,7 +951,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="36" data-listing-title-sort="About Time">
+<tr data-index="39" data-listing-title-sort="About Time">
 <td>
 <span class="listing-title">About Time</span>
 </td>
@@ -932,7 +964,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="37" data-listing-title-sort="Belfast">
+<tr data-index="40" data-listing-title-sort="Belfast">
 <td>
 <span class="listing-title">Belfast</span>
 </td>
@@ -945,7 +977,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="38" data-listing-title-sort="Small Things Like These">
+<tr data-index="41" data-listing-title-sort="Small Things Like These">
 <td>
 <span class="listing-title">Small Things Like These</span>
 </td>
@@ -958,7 +990,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="39" data-listing-title-sort="I'm Still Here">
+<tr data-index="42" data-listing-title-sort="I'm Still Here">
 <td>
 <span class="listing-title">I’m Still Here</span>
 </td>
@@ -971,7 +1003,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="40" data-listing-title-sort="How to Make Millions Before Grandma Dies">
+<tr data-index="43" data-listing-title-sort="How to Make Millions Before Grandma Dies">
 <td>
 <span class="listing-title">How to Make Millions Before Grandma Dies</span>
 </td>
@@ -984,7 +1016,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="41" data-listing-title-sort="Past Lives">
+<tr data-index="44" data-listing-title-sort="Past Lives">
 <td>
 <span class="listing-title">Past Lives</span>
 </td>
@@ -997,7 +1029,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="42" data-listing-title-sort="All We Imagine as Light">
+<tr data-index="45" data-listing-title-sort="All We Imagine as Light">
 <td>
 <span class="listing-title">All We Imagine as Light</span>
 </td>
@@ -1010,7 +1042,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="43" data-listing-title-sort="The Holdovers">
+<tr data-index="46" data-listing-title-sort="The Holdovers">
 <td>
 <span class="listing-title">The Holdovers</span>
 </td>
@@ -1023,7 +1055,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="44" data-listing-title-sort="The Grand Budapest Hotel">
+<tr data-index="47" data-listing-title-sort="The Grand Budapest Hotel">
 <td>
 <span class="listing-title">The Grand Budapest Hotel</span>
 </td>
@@ -1036,7 +1068,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="45" data-listing-title-sort="Sicario">
+<tr data-index="48" data-listing-title-sort="Sicario">
 <td>
 <span class="listing-title">Sicario</span>
 </td>
@@ -1049,7 +1081,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="46" data-listing-title-sort="I'm No Longer Here">
+<tr data-index="49" data-listing-title-sort="I'm No Longer Here">
 <td>
 <span class="listing-title">I’m No Longer Here</span>
 </td>
@@ -1062,7 +1094,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="47" data-listing-title-sort="The Florida Project">
+<tr data-index="50" data-listing-title-sort="The Florida Project">
 <td>
 <span class="listing-title">The Florida Project</span>
 </td>
@@ -1075,7 +1107,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="48" data-listing-title-sort="Dune">
+<tr data-index="51" data-listing-title-sort="Dune">
 <td>
 <span class="listing-title">Dune</span>
 </td>
@@ -1088,7 +1120,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="49" data-listing-title-sort="Dune: Part Two">
+<tr data-index="52" data-listing-title-sort="Dune: Part Two">
 <td>
 <span class="listing-title">Dune: Part Two</span>
 </td>
@@ -1101,7 +1133,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="50" data-listing-title-sort="Arrival">
+<tr data-index="53" data-listing-title-sort="Arrival">
 <td>
 <span class="listing-title">Arrival</span>
 </td>
@@ -1114,7 +1146,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="51" data-listing-title-sort="Gladiator">
+<tr data-index="54" data-listing-title-sort="Gladiator">
 <td>
 <span class="listing-title">Gladiator</span>
 </td>
@@ -1127,7 +1159,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="52" data-listing-title-sort="Blade Runner">
+<tr data-index="55" data-listing-title-sort="Blade Runner">
 <td>
 <span class="listing-title">Blade Runner</span>
 </td>
@@ -1140,7 +1172,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="53" data-listing-title-sort="Lion">
+<tr data-index="56" data-listing-title-sort="Lion">
 <td>
 <span class="listing-title">Lion</span>
 </td>
@@ -1153,7 +1185,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="54" data-listing-title-sort="Darkest Hour">
+<tr data-index="57" data-listing-title-sort="Darkest Hour">
 <td>
 <span class="listing-title">Darkest Hour</span>
 </td>
@@ -1166,7 +1198,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="55" data-listing-title-sort="La La Land">
+<tr data-index="58" data-listing-title-sort="La La Land">
 <td>
 <span class="listing-title">La La Land</span>
 </td>
@@ -1179,7 +1211,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="56" data-listing-title-sort="Manchester By The Sea">
+<tr data-index="59" data-listing-title-sort="Manchester By The Sea">
 <td>
 <span class="listing-title">Manchester By The Sea</span>
 </td>
@@ -1192,7 +1224,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="57" data-listing-title-sort="Dunkirk">
+<tr data-index="60" data-listing-title-sort="Dunkirk">
 <td>
 <span class="listing-title">Dunkirk</span>
 </td>
@@ -1205,7 +1237,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="58" data-listing-title-sort="The Revenant">
+<tr data-index="61" data-listing-title-sort="The Revenant">
 <td>
 <span class="listing-title">The Revenant</span>
 </td>
@@ -1218,7 +1250,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="59" data-listing-title-sort="Blade Runner 2049">
+<tr data-index="62" data-listing-title-sort="Blade Runner 2049">
 <td>
 <span class="listing-title">Blade Runner 2049</span>
 </td>
@@ -1231,7 +1263,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="60" data-listing-title-sort="Baby Driver">
+<tr data-index="63" data-listing-title-sort="Baby Driver">
 <td>
 <span class="listing-title">Baby Driver</span>
 </td>
@@ -1244,7 +1276,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="61" data-listing-title-sort="The Big Sick">
+<tr data-index="64" data-listing-title-sort="The Big Sick">
 <td>
 <span class="listing-title">The Big Sick</span>
 </td>
@@ -1257,7 +1289,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="62" data-listing-title-sort="The Way, Way Back">
+<tr data-index="65" data-listing-title-sort="The Way, Way Back">
 <td>
 <span class="listing-title">The Way, Way Back</span>
 </td>
@@ -1270,7 +1302,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="63" data-listing-title-sort="Mud">
+<tr data-index="66" data-listing-title-sort="Mud">
 <td>
 <span class="listing-title">Mud</span>
 </td>
@@ -1283,7 +1315,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="64" data-listing-title-sort="The Lord of the Rings: The Fellowship of the Ring">
+<tr data-index="67" data-listing-title-sort="The Lord of the Rings: The Fellowship of the Ring">
 <td>
 <span class="listing-title">The Lord of the Rings: The Fellowship of the Ring</span>
 </td>
@@ -1296,7 +1328,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="65" data-listing-title-sort="The Lord of the Rings: The Two Towers">
+<tr data-index="68" data-listing-title-sort="The Lord of the Rings: The Two Towers">
 <td>
 <span class="listing-title">The Lord of the Rings: The Two Towers</span>
 </td>
@@ -1309,7 +1341,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="66" data-listing-title-sort="The Lord of the Rings: The Return of the King">
+<tr data-index="69" data-listing-title-sort="The Lord of the Rings: The Return of the King">
 <td>
 <span class="listing-title">The Lord of the Rings: The Return of the King</span>
 </td>
@@ -1322,7 +1354,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="67" data-listing-title-sort="Mission: Impossible – Rogue Nation">
+<tr data-index="70" data-listing-title-sort="Mission: Impossible – Rogue Nation">
 <td>
 <span class="listing-title">Mission: Impossible – Rogue Nation</span>
 </td>
@@ -1335,7 +1367,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="68" data-listing-title-sort="Mission: Impossible – Fallout">
+<tr data-index="71" data-listing-title-sort="Mission: Impossible – Fallout">
 <td>
 <span class="listing-title">Mission: Impossible – Fallout</span>
 </td>
@@ -1348,7 +1380,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="69" data-listing-title-sort="Schindler's List">
+<tr data-index="72" data-listing-title-sort="Schindler's List">
 <td>
 <span class="listing-title">Schindler’s List</span>
 </td>
@@ -1361,7 +1393,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="70" data-listing-title-sort="Planet of the Apes">
+<tr data-index="73" data-listing-title-sort="Planet of the Apes">
 <td>
 <span class="listing-title">Planet of the Apes</span>
 </td>
@@ -1374,7 +1406,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="71" data-listing-title-sort="Halloween Is Grinch Night">
+<tr data-index="74" data-listing-title-sort="Halloween Is Grinch Night">
 <td>
 <span class="listing-title">Halloween Is Grinch Night</span>
 </td>
@@ -1387,7 +1419,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="72" data-listing-title-sort="How the Grinch Stole Christmas!">
+<tr data-index="75" data-listing-title-sort="How the Grinch Stole Christmas!">
 <td>
 <span class="listing-title">How the Grinch Stole Christmas!</span>
 </td>
@@ -1400,7 +1432,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="73" data-listing-title-sort="Rise of the Planet of the Apes">
+<tr data-index="76" data-listing-title-sort="Rise of the Planet of the Apes">
 <td>
 <span class="listing-title">Rise of the Planet of the Apes</span>
 </td>
@@ -1413,7 +1445,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="74" data-listing-title-sort="Dawn of the Planet of the Apes">
+<tr data-index="77" data-listing-title-sort="Dawn of the Planet of the Apes">
 <td>
 <span class="listing-title">Dawn of the Planet of the Apes</span>
 </td>
@@ -1426,7 +1458,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="75" data-listing-title-sort="Jurrasic Park">
+<tr data-index="78" data-listing-title-sort="Jurrasic Park">
 <td>
 <span class="listing-title">Jurrasic Park</span>
 </td>
@@ -1439,7 +1471,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="76" data-listing-title-sort="Saving Private Ryan">
+<tr data-index="79" data-listing-title-sort="Saving Private Ryan">
 <td>
 <span class="listing-title">Saving Private Ryan</span>
 </td>
@@ -1452,7 +1484,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="77" data-listing-title-sort="Minority Report">
+<tr data-index="80" data-listing-title-sort="Minority Report">
 <td>
 <span class="listing-title">Minority Report</span>
 </td>
@@ -1465,7 +1497,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="78" data-listing-title-sort="War of the Worlds">
+<tr data-index="81" data-listing-title-sort="War of the Worlds">
 <td>
 <span class="listing-title">War of the Worlds</span>
 </td>
@@ -1478,7 +1510,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="79" data-listing-title-sort="Kiki's Delivery Service">
+<tr data-index="82" data-listing-title-sort="Kiki's Delivery Service">
 <td>
 <span class="listing-title">Kiki’s Delivery Service</span>
 </td>
@@ -1491,7 +1523,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="80" data-listing-title-sort="Princess Mononoke">
+<tr data-index="83" data-listing-title-sort="Princess Mononoke">
 <td>
 <span class="listing-title">Princess Mononoke</span>
 </td>
@@ -1504,7 +1536,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="81" data-listing-title-sort="Spirited Away">
+<tr data-index="84" data-listing-title-sort="Spirited Away">
 <td>
 <span class="listing-title">Spirited Away</span>
 </td>
@@ -1517,7 +1549,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="82" data-listing-title-sort="The Dig">
+<tr data-index="85" data-listing-title-sort="The Dig">
 <td>
 <span class="listing-title">The Dig</span>
 </td>
@@ -1530,7 +1562,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="83" data-listing-title-sort="Howl's Moving Castle">
+<tr data-index="86" data-listing-title-sort="Howl's Moving Castle">
 <td>
 <span class="listing-title">Howl’s Moving Castle</span>
 </td>
@@ -1543,7 +1575,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="84" data-listing-title-sort="The Incredibles">
+<tr data-index="87" data-listing-title-sort="The Incredibles">
 <td>
 <span class="listing-title">The Incredibles</span>
 </td>
@@ -1556,7 +1588,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="85" data-listing-title-sort="The Wind Rises">
+<tr data-index="88" data-listing-title-sort="The Wind Rises">
 <td>
 <span class="listing-title">The Wind Rises</span>
 </td>
@@ -1569,7 +1601,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="86" data-listing-title-sort="Silence">
+<tr data-index="89" data-listing-title-sort="Silence">
 <td>
 <span class="listing-title">Silence</span>
 </td>
@@ -1582,7 +1614,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="87" data-listing-title-sort="The Departed">
+<tr data-index="90" data-listing-title-sort="The Departed">
 <td>
 <span class="listing-title">The Departed</span>
 </td>
@@ -1595,7 +1627,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="88" data-listing-title-sort="Shutter Island">
+<tr data-index="91" data-listing-title-sort="Shutter Island">
 <td>
 <span class="listing-title">Shutter Island</span>
 </td>
@@ -1608,7 +1640,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="89" data-listing-title-sort="The Lion King">
+<tr data-index="92" data-listing-title-sort="The Lion King">
 <td>
 <span class="listing-title">The Lion King</span>
 </td>
@@ -1621,7 +1653,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="90" data-listing-title-sort="Finding Nemo">
+<tr data-index="93" data-listing-title-sort="Finding Nemo">
 <td>
 <span class="listing-title">Finding Nemo</span>
 </td>
@@ -1634,7 +1666,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="91" data-listing-title-sort="Everything Everywhere All at Once">
+<tr data-index="94" data-listing-title-sort="Everything Everywhere All at Once">
 <td>
 <span class="listing-title">Everything Everywhere All at Once</span>
 </td>
@@ -1655,50 +1687,15 @@ window.Quarto = {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const toggle = window.document.createElement('button');
-      toggle.type = "button";
-      toggle.setAttribute("role", "switch");
-      toggle.setAttribute("aria-checked", "false");
-      toggle.classList.add('top-right');
-      toggle.classList.add('quarto-color-scheme-toggle');
-      toggle.setAttribute("aria-label", "Toggle dark mode");
-      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      toggle.appendChild(i);
-      // Put the toggle in a landmark of its own, so that landmark navigation
-      // can reach it.
-      //
-      // The container is always a fresh direct child of body, and the toggle is
-      // never moved into page furniture that the theme or the author controls.
-      // The toggle is positioned against the page, so any ancestor that
-      // establishes a containing block captures it: a positioned element or a
-      // grid for position: absolute, and transform, filter, will-change or
-      // contain for position: fixed. A direct child of body has none of these
-      // to inherit, and the shift when one appears is silent and visual.
-      //
-      // ARIA says a document should have at most one banner, and axe reports a
-      // duplicate whether or not the banners carry distinct labels. So use a
-      // header when the page has no banner yet, and a named region otherwise.
-      //
-      // A header is a banner wherever it sits, unless it is inside sectioning
-      // content, so this cannot just look at the children of body: a custom
-      // page layout wraps the title block header in a plain div. An explicit
-      // role="banner" always counts.
-      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
-      const hasBanner = Array.from(
-        window.document.querySelectorAll('header:not([role]), [role="banner"]')
-      ).some(function(el) {
-        return el.hasAttribute("role") || el.closest(sectioning) === null;
-      });
-      const container = window.document.createElement(hasBanner ? "div" : "header");
-      if (hasBanner) {
-        container.setAttribute("role", "region");
-        container.setAttribute("aria-label", "Toggle dark mode");
-      }
-      container.classList.add('quarto-color-scheme-toggle-container');
-      container.appendChild(toggle);
-      window.document.body.appendChild(container);
+      a.appendChild(i);
+      window.document.body.appendChild(a);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -1777,8 +1774,7 @@ window.Quarto = {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1787,69 +1783,8 @@ window.Quarto = {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1863,7 +1798,6 @@ window.Quarto = {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2026,54 +1960,44 @@ window.Quarto = {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2171,9 +2095,6 @@ window.Quarto = {
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
