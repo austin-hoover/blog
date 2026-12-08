@@ -1,0 +1,6 @@
+---
+title: "Papers"
+draft: True
+---
+
+* [Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II](https://arxiv.org/abs/2612.08395) --- Dong, Wu, Edelen, Kochenderfer
