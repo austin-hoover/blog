@@ -3,4 +3,6 @@ title: "Papers"
 draft: True
 ---
 
+* https://arxiv.org/pdf/2605.27282
+* [Symplectic Normal Coordinates Flow for Generative Modeling of Hamiltonian Systems](https://arxiv.org/abs/2611.11061)
 * [Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II](https://arxiv.org/abs/2612.08395) --- Dong, Wu, Edelen, Kochenderfer
