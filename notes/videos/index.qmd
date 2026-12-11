@@ -1,11 +1,12 @@
 ---
 title: "Videos"
 date: 2026-03-20
-date-modified: 2026-12-09
+date-modified: 2026-12-10
 ---
 
 * [The Moral Foundations of Politics - 17. Distributive Justice and the Welfare State](https://youtu.be/s3urPwTmTnI?si=Yh1NahKG9_etNOo9)
 * [The Moral Foundations of Politics - 16. The Rawlsian Social Contract](https://youtu.be/6uV3p9bMD4I?si=J9zjn19_mnC8xhBU)
+* [The Moral Foundations of Politics - 15. Compensation versus Redistribution](https://youtu.be/NMaUkKW7a8Q?si=tx16Sar19HqkEozi)
 * [The Moral Foundations of Politics - 14. Rights as Side Constraints and the Minimal State](https://youtu.be/J4LcOp6WZwo?si=9-Z20gw2OZVn7E8b)
 * [The Moral Foundations of Politics - 13. Appropriating Locke Today](https://youtu.be/0ND8N7v3cgk?si=cL1G0otmmfhZUpQW)
 * [The Moral Foundations of Politics - 8. Limits of the Neoclassical Synthesis](https://youtu.be/dOj7Tx9-o9s?si=A6FlwGEHhjLEFWuw)
