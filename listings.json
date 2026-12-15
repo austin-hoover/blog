@@ -85,6 +85,7 @@
   {
     "listing": "/notes.html",
     "items": [
+      "/notes/documentaries/index.html",
       "/notes/films/index.html",
       "/notes/reading-list/index.html",
       "/notes/books/index.html",
@@ -105,7 +106,6 @@
       "/notes/wakefield-acceleration/index.html",
       "/notes/chao-wake-fields/index.html",
       "/notes/electron-cloud/index.html",
-      "/notes/documentaries/index.html",
       "/notes/shows/index.html",
       "/notes/beam-plasma-physics-simulation/index.html",
       "/notes/nonlinear-dynamics/index.html",
