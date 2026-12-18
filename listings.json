@@ -85,8 +85,8 @@
   {
     "listing": "/notes.html",
     "items": [
-      "/notes/documentaries/index.html",
       "/notes/films/index.html",
+      "/notes/documentaries/index.html",
       "/notes/reading-list/index.html",
       "/notes/books/index.html",
       "/notes/videos/index.html",
