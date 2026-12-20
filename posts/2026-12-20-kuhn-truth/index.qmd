@@ -1,0 +1,16 @@
+---
+title: "Kuhn: truth in science"
+author: Austin Hoover
+date: 2026-12-20
+categories:
+  - science
+  - books
+---
+
+From Kuhn, *The Structure of Scientific Revolutions*, Chapter 13 (Progress Through Revolutions)
+
+> It is now time to notice that until the last very few pages the term "truth" had entered this essay only in a quotation from Francis Bacon. And even in those pages it entered only as a source for the scientist’s conviction that incompatible rules for doing science cannot coexist except during revolutions when the profession’s main task is to eliminate all sets but one. The developmental process described in this essay has been a process of evolution from primitive beginnings—a process whose successive stages are characterized by an increasingly detailed and refined understanding of nature. But nothing that has been or will be said makes it a process of evolution toward anything. Inevitably that lacuna will have disturbed many readers. We are all deeply accustomed to seeing science as the one enterprise that draws constantly nearer to some goal set by nature in advance.
+> 
+> But need there be any such goal? Can we not account for both science’s existence and its success in terms of evolution from the community’s state of knowledge at any given time? Does it really help to imagine that there is some one full, objective, true account of nature and that the proper measure of scientific achievement is the extent to which it brings us closer to that ultimate goal? If we can learn to substitute evolution-from-what-we-do- know for evolution-toward-what-we-wish-to-know, a number of vexing problems may vanish in the process. Somewhere in this maze, for example, must lie the problem of induction. [169-170]
+
+> Anyone who has followed the argument this far will nevertheless feel the need to ask why the evolutionary process should work. What must nature, including man, be like in order that science be possible at all? Why should scientific communities be able to reach a firm consensus unattainable in other fields? Why should consensus endure across one paradigm change after another? And why should paradigm change invariably produce an instrument more perfect in any sense than those known before? From one point of view those questions, excepting the first, have already been answered. But from another they are as open as they were when this essay began. It is not only the scientific community that must be special. The world of which that community is a part must also possess quite special characteristics, and we are no closer than we were at the start to knowing what these must be. That problem—What must the world be like in order that man may know it?—was not, however, created by this essay. On the contrary, it is as old as science itself, and it remains unanswered. But it need not be answered in this place. Any conception of nature compatible with the growth of science by proof is compatible with the evolutionary view of science developed here. Since this view is also compatible with close observation of scientific life, there are strong arguments for employing it in attempts to solve the host of problems that still remain. [172]

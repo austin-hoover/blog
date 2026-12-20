@@ -1,5 +1,5 @@
 ---
-title: "Deliberative rationality"
+title: "Rawls: deliberative rationality"
 author: Austin Hoover
 date: 2026-11-02
 categories:

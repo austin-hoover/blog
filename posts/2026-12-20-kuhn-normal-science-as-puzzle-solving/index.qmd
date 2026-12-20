@@ -1,0 +1,16 @@
+---
+title: "Kuhn: can we derive Newtonian dynamics from relativistic dynamics?"
+author: Austin Hoover
+date: 2026-12-20
+categories:
+  - science
+  - books
+---
+
+From Kuhn, *The Structure of Scientific Revolutions*, Chapter 9 (The Nature and Necessity of Scientific Revolutions):
+
+
+Can Newtonian dynamics really be *derived* from relativistic dynamics? What would such a derivation look like? Imagine a set of statements, $E_1, E_2, \dots , E_n$, which together embody the laws of relativity theory. These statements contain variables and parameters representing spatial position, time, rest mass, etc. From them, together with the apparatus of logic and mathematics, is deducible a whole set of further statements including some that can be checked by observation. To prove the adequacy of Newtonian dynamics as a special case, we must add to the $E_1$’s additional statements, like $(v/c)2 \ll 1$, restricting the range of the parameters and variables. This enlarged set of statements is then manipulated to yield a new set, $N_1, N_2, \dots , N_m$, which is identical in form with Newton’s laws of motion, the law of gravity, and so on. Apparently Newtonian dynamics has been derived from Einsteinian, subject to a few limiting conditions.
+
+Yet the derivation is spurious, at least to this point. Though the $N_1$’s are a special case of the laws of relativistic mechanics, they are not Newton’s Laws. Or at least they are not unless those laws are reinterpreted in a way that would have been impossible until after Einstein’s work. The variables and parameters that in the Einsteinian $E_1$’s represented spatial position, time, mass, etc., still occur in the $N_1$'s; and they there still represent Einsteinian space, time, and mass. But the physical referents of these Einsteinian concepts are by no means identical with those of the Newtonian concepts that bear the same name. (Newtonian mass is conserved; Einsteinian is convertible with energy. Only at low relative velocities may the two be measured in the same way, and even then they must not be conceived to be the same.) Unless we change the definitions of the variables in the $N_1$’s, the statements we have derived are not Newtonian. If we do change them, we cannot properly be said to have *derived* Newton’s Laws, at least not in any sense of “derive” now generally recognized. Our argument has, of course, explained why Newton’s Laws ever seemed to work. In doing so it has justified, say, an automobile driver in acting as though he lived in a Newtonian universe. An argument of the same type is used to justify teaching earth-centered astronomy to surveyors. But the argument has still not done what it purported to do. It has not, that is, shown Newton’s Laws to be a limiting case of Einstein’s. For in the passage to the limit it is not only the forms of the laws that have changed. Simultaneously we have had to alter the fundamental structural elements of which the universe to which they apply is composed. [101-102]
+

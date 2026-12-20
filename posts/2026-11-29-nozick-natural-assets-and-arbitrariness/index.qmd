@@ -1,5 +1,5 @@
 ---
-title: "Natural assets and arbitrariness"
+title: "Nozick: natural assets and arbitrariness"
 author: Austin Hoover
 date: 2026-11-29
 categories:

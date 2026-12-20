@@ -1,0 +1,12 @@
+---
+title: "Kuhn: extraordinary research"
+author: Austin Hoover
+date: 2026-12-20
+categories:
+  - science
+  - books
+---
+
+From Kuhn, *The Structure of Scientific Revolutions*, Chapter 8 (The Response to Crisis):
+
+> Extraordinary research must have still other manifestations and effects, but in this area we have scarcely begun to discover the questions that need to be asked. Perhaps, however, no more are needed at this point. The preceding remarks should suffice to show how crisis simultaneously loosens the stereotypes and provides the incremental data necessary for a fundamental paradigm shift. Sometimes the shape of the new paradigm is foreshadowed in the structure that extraordinary research has given to the anomaly. Einstein wrote that before he had any substitute for classical mechanics, he could see the interrelation between the known anomalies of black-body radiation, the photoelectric effect, and specific heats. More often no such structure is consciously seen in advance. Instead, the new paradigm, or a sufficient hint to permit later articulation, emerges all at once, sometimes in the middle of the night, in the mind of a man deeply immersed in crisis. What the nature of that final stage is—how an individual invents (or finds he has invented) a new way of giving order to data now all assembled—must here remain inscrutable and may be permanently so. Let us here note only one thing about it. Almost always the men who achieve these fundamental inventions of a new paradigm have been either very young or very new to the field whose paradigm they change.15 And perhaps that point need not have been made explicit, for obviously these are the men who, being little committed by prior practice to the traditional rules of normal science, are particularly likely to see that those rules no longer define a playable game and to conceive another set that can replace them. [89-90]
