@@ -1,7 +1,7 @@
 ---
 title: "Philosophy of science"
 date: 2026-02-22
-date-modified: 2026-06-02
+date-modified: 2026-12-20
 ---
 
 
@@ -14,11 +14,14 @@ date-modified: 2026-06-02
 * [*How the Laws of Physics Lie*](https://www.amazon.com/How-Laws-Physics-Nancy-Cartwright/dp/0198247044) --- Nancy Cartwright (1983)
 * [*Laws of Physics (Elements in the Philosophy of Physics)*](https://www.amazon.com/Laws-Physics-Elements-Philosophy/dp/100901272X) --- Eddie Chen (2024)
 * [*Causation as Folk Science*](https://sites.pitt.edu/~jdnorton/papers/003004.pdf) --- John Norton (2003)
+* [*The Structure of Scientific Revolutions*](https://www.columbia.edu/cu/tract/projects/complexity-theory/kuhn-the-structure-of-scien.pdf) --- Thomas Kuhni (1962)
+* [*Scientific Revolutions*](https://plato.stanford.edu/entries/scientific-revolutions/) --- Stanford Encyclopedia of Philosophy (2009)
 
 
 #### Videos
 
-* [Timothy Williamson: Is Philosophy a Science?](https://www.youtube.com/watch?v=O3LXQJ31SG4)
+* [Timothy Williamson: Is Philosophy a Science?](https://youtu.be/O3LXQJ31SG4?si=pH3ojnKiAm4DZzNU)
+* [David Albert - "Worries About Accounts of Probability in Everettian Understandings of QM"](https://youtu.be/FyvgBe9VV70?si=y-j7qwE2CcEJq2_6)
 
 
 #### Queue
@@ -26,8 +29,6 @@ date-modified: 2026-06-02
 * [*Studies in the Logic of Confirmation*](https://www.andrew.cmu.edu/user/kk3n/philsciclass/hempelconf.pdf) --- Carl Gustav Hempel (1945)
 * [*Two Dogmas of Empiricism*](https://www.theologie.uzh.ch/dam/jcr:ffffffff-fbd6-1538-0000-000070cf64bc/Quine51.pdf) --- Willard Van Orman Quine (1951)
 * [*Science: Conjectures and Refutations*](http://www.dpi.inpe.br/gilberto/cursos/cst-311/popper_conjectures_refutations.pdf) --- Karl Popper (1962)
-* [*The Structure of Scientific Revolutions*](https://www.lri.fr/~mbl/Stanford/CS477/papers/Kuhn-SSR-2ndEd.pdf) --- Thomas Kuhni (1962)
-* [*Scientific Revolutions*](https://plato.stanford.edu/entries/scientific-revolutions/) --- Stanford Encyclopedia of Philosophy (2009)
 * [*"The Structure of Scientific Revolutions" and its Significance: An Essay Review of the Fiftieth Anniversary Edition*](https://www.researchgate.net/publication/260138780_The_Structure_of_Scientific_Revolutions_and_its_Significance_An_Essay_Review_of_the_Fiftieth_Anniversary_Edition) --- Alexander Bird (2012)
 * [*Theory and Reality: An Introduction to the Philosophy of Science*](https://www.amazon.com/Theory-Reality-Introduction-Philosophy-Foundations/dp/0226300633) --- Peter Godfrey-Smith (2003)
 * *Foundations of Quantum Mechanics* --- Adlam (2021)
