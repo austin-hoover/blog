@@ -10,7 +10,28 @@
 <atom:link href="https://austin-hoover.github.io/blog/notes.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Mon, 23 Nov 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Possible worlds</title>
+  <link>https://austin-hoover.github.io/blog/notes/possible-worlds/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><strong>Queue</strong></p>
+<ul>
+<li><em>Possible Worlds</em> — Stanford Encyclopedia of Philosophy (2013)</li>
+<li><em>On the Plurality of Worlds</em> — David Lewis (1986)</li>
+</ul>
+
+
+
+ ]]></description>
+  <guid>https://austin-hoover.github.io/blog/notes/possible-worlds/</guid>
+  <pubDate>Sun, 20 Dec 2026 05:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Chess</title>
   <link>https://austin-hoover.github.io/blog/notes/chess/</link>
@@ -3164,32 +3185,6 @@ Year
 </div> ]]></description>
   <guid>https://austin-hoover.github.io/blog/notes/halo-formation/</guid>
   <pubDate>Tue, 03 Feb 2026 05:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Articles</title>
-  <link>https://austin-hoover.github.io/blog/notes/articles/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<ul>
-<li><a href="https://web.maths.unsw.edu.au/~jim/retired.html">David Stove: Living Retired</a></li>
-<li><a href="http://www.supertopo.com/climbers-forum/268647/Frank-Sacherer-1940-1978">Frank-Sacherer</a></li>
-<li><a href="https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/">An AI agent published a hit piece on me</a></li>
-<li><a href="https://www.chronicle.com/article/why-academics-stink-at-writing/">Why academics stink at writing</a></li>
-<li><a href="https://archive.nytimes.com/opinionator.blogs.nytimes.com/2012/07/23/zombie-nouns/">Zombie nouns</a></li>
-<li><a href="https://upstream.force11.org/the-preprint-revolution-implications-for-bibliographic-databases/">The preprint revolution</a></li>
-<li><a href="https://www.polygon.com/features/2020/5/27/21265613/runescape-is-helping-venezuelans-survive">Runescape helps Venezuelans survive</a></li>
-<li><a href="https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html">The False Promise of ChatGPT</a></li>
-</ul>
-
-
-
- ]]></description>
-  <guid>https://austin-hoover.github.io/blog/notes/articles/</guid>
-  <pubDate>Sun, 01 Feb 2026 05:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
